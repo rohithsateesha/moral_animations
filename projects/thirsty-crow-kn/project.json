@@ -1,0 +1,21 @@
+{
+  "title": "ಬಾಯಾರಿದ ಕಾಗೆ",
+  "language_code": "kn-IN",
+  "narrator_voice": "chaitra_kn_narration",
+  "narration_pace": 0.9,
+  "style_line": "Soft 2D storybook illustration, gentle watercolor textures, warm pastel colors, simple rounded shapes, soft lighting, friendly for young children. No text, no letters, no logos.",
+  "motion_suffix": "Gentle, slow storybook animation. Characters keep exactly the same look throughout. Mouths closed.",
+  "negative_prompt": "blur, distortion, extra limbs, morphing, flickering, text, watermark, talking mouth, scary",
+  "characters": [
+    {
+      "character_id": "kage",
+      "description": "Kage: a small friendly black crow with soft grey feathers on her neck, big round kind eyes, a short orange beak, and a tiny red cloth tied around one wing."
+    }
+  ],
+  "scene_reference_shot": 2,
+  "takes_per_shot": 1,
+  "music_volume": 0.18,
+  "burn_captions": false,
+  "use_clip_audio": true,
+  "clip_audio_volume": 1.0
+}

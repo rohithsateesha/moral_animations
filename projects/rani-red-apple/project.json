@@ -1,0 +1,16 @@
+{
+  "title": "Rani and the Red Apple",
+  "language_code": "en-IN",
+  "narrator_voice": "ritu",
+  "narration_pace": 0.9,
+  "style_line": "Soft 2D storybook illustration, gentle watercolor textures, warm pastel colors, simple rounded shapes, soft lighting, friendly for young children. No text, no letters, no logos.",
+  "motion_suffix": "Gentle, slow storybook animation. Characters keep exactly the same look throughout. Mouths closed.",
+  "negative_prompt": "blur, distortion, extra limbs, morphing, flickering, text, watermark, talking mouth, scary",
+  "characters": [
+    {"character_id": "rani", "description": "Rani: a small white rabbit girl with one floppy left ear and one upright right ear, big round brown eyes, a pink nose, and a blue knitted scarf."},
+    {"character_id": "thatha", "description": "Tortoise Thatha: a kind old tortoise with a green patterned shell, round wire glasses, a short white beard, and a small wooden walking stick."}
+  ],
+  "scene_reference_shot": 2,
+  "takes_per_shot": 2,
+  "music_volume": 0.18
+}

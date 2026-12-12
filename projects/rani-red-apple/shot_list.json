@@ -1,0 +1,26 @@
+{
+  "title": "Rani and the Red Apple",
+  "moral": "Honesty: return what isn't yours.",
+  "shots": [
+    {"shot_number": 1, "seconds": 6, "character_ids": ["rani"],
+     "visual": "Rani hopping out of a small burrow onto a green meadow at sunrise, a big oak tree in the distance, little flowers in the grass",
+     "motion": "Rani hops slowly forward out of the burrow onto the grass, ears bouncing gently. The camera slowly follows her. Flowers sway in a light breeze.",
+     "narration": "This is Rani the rabbit. She loves sunny mornings."},
+    {"shot_number": 2, "seconds": 6, "character_ids": ["rani"],
+     "visual": "Rani standing under the big oak tree, looking with wide surprised eyes at a shiny red apple on the grass in front of her",
+     "motion": "Rani leans toward the apple, her eyes widen and her ears perk up. Slow camera push-in toward her face.",
+     "narration": "Under the big tree, Rani found a shiny red apple."},
+    {"shot_number": 3, "seconds": 6, "character_ids": ["thatha"],
+     "visual": "Tortoise Thatha walking slowly across the meadow with his stick, looking sad and searching the grass",
+     "motion": "Tortoise Thatha walks slowly with his stick, turning his head left and right sadly. The camera stays still.",
+     "narration": "But Tortoise Thatha was sad. He had lost his apple."},
+    {"shot_number": 4, "seconds": 6, "character_ids": ["rani", "thatha"],
+     "visual": "Rani holding a red apple out with both paws toward Tortoise Thatha under the oak tree. Thatha looks up at her, surprised",
+     "motion": "Rani steps forward and holds the apple out toward Tortoise Thatha. He slowly looks up at her. The camera stays still.",
+     "narration": "Rani hopped over and asked, 'Is this yours?'"},
+    {"shot_number": 5, "seconds": 6, "character_ids": ["rani", "thatha"],
+     "visual": "Rani and Tortoise Thatha sitting side by side under the oak tree in golden evening light, both smiling, the red apple between them",
+     "motion": "Tortoise Thatha smiles and nods slowly. Rani smiles and wiggles her nose. Slow camera pull-back, warm light.",
+     "narration": "'Thank you, Rani!' Being honest makes everyone happy."}
+  ]
+}

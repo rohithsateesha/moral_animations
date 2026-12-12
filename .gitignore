@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Moral video pipeline: generated media (large, reproducible)
+projects/*/keyframes/
+projects/*/characters/*.png
+projects/*/takes/
+projects/*/clips/
+projects/*/audio/narration*.wav
+projects/*/output/
+projects/*/frames/
+projects/*/audio/samples/

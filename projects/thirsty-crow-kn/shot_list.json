@@ -1,0 +1,56 @@
+{
+  "title": "ಬಾಯಾರಿದ ಕಾಗೆ",
+  "moral": "Patience and cleverness solve problems.",
+  "shots": [
+    {
+      "shot_number": 1,
+      "seconds": 6,
+      "character_ids": [
+        "kage"
+      ],
+      "visual": "Kage the crow flying slowly over a dry golden field in a simple Indian village on a very hot sunny day, a big warm sun in the sky, looking tired",
+      "motion": "Kage flaps her wings slowly and glides forward over the dry field. The camera slowly follows her. Heat shimmer in the air.",
+      "narration": "ಒಂದು ಬಿಸಿಲಿನ ದಿನ. ಕಾಗೆಗೆ ತುಂಬಾ ಬಾಯಾರಿಕೆ ಆಯಿತು."
+    },
+    {
+      "shot_number": 2,
+      "seconds": 6,
+      "character_ids": [
+        "kage"
+      ],
+      "visual": "Kage the crow standing beside a tall clay pot in a dry village yard, peeking into the pot with a sad face, a little water shining far down at the bottom of the pot, small round pebbles on the ground nearby",
+      "motion": "Kage stretches her neck and peeks into the pot, then tilts her head sadly. Slow camera push-in toward the pot.",
+      "narration": "ಕಾಗೆಗೆ ಒಂದು ಮಡಕೆ ಸಿಕ್ಕಿತು. ಆದರೆ ನೀರು ತುಂಬಾ ಕೆಳಗಿತ್ತು."
+    },
+    {
+      "shot_number": 3,
+      "seconds": 6,
+      "character_ids": [
+        "kage"
+      ],
+      "visual": "Kage the crow standing beside the clay pot, looking thoughtful with one wing raised near her head, a small glowing light-bulb-like sparkle above her, many small round pebbles on the ground",
+      "motion": "Kage tilts her head, looks at the pebbles, and her eyes light up. The camera stays still.",
+      "narration": "ಕಾಗೆ ಯೋಚಿಸಿತು. ಅಲ್ಲಿ ಸಣ್ಣ ಸಣ್ಣ ಕಲ್ಲುಗಳಿದ್ದವು."
+    },
+    {
+      "shot_number": 4,
+      "seconds": 6,
+      "character_ids": [
+        "kage"
+      ],
+      "visual": "Kage the crow holding a small pebble in her beak above the clay pot, the water inside the pot slowly rising higher, a few pebbles already inside",
+      "motion": "Kage stays in the same spot beside the pot, and the pot never moves. She lifts a pebble in her beak and drops it into the pot, and the water rises a little. The red cloth stays tied on her wing. The camera stays completely still.",
+      "narration": "ಕಾಗೆ ಒಂದೊಂದೇ ಕಲ್ಲನ್ನು ಮಡಕೆಗೆ ಹಾಕಿತು. ನೀರು ಮೇಲೆ ಬಂತು."
+    },
+    {
+      "shot_number": 5,
+      "seconds": 6,
+      "character_ids": [
+        "kage"
+      ],
+      "visual": "Kage the crow drinking happily from the top of the clay pot full of water, golden evening light, a gentle smile, simple Indian village yard",
+      "motion": "Kage dips her beak into the pot and drinks, then lifts her head and smiles. The pot, the background and the red cloth on her wing stay exactly the same. The camera stays completely still.",
+      "narration": "ಕಾಗೆ ನೀರು ಕುಡಿದು ಖುಷಿಯಾಯಿತು. ತಾಳ್ಮೆ ಮತ್ತು ಬುದ್ಧಿ ಗೆಲ್ಲುತ್ತವೆ."
+    }
+  ]
+}
